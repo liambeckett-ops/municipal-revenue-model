@@ -1,0 +1,15 @@
+revenue_source,original_budget,final_budget,actual_revenue,reported_variance,calculated_variance,validation_passed,fiscal_year,municipality,fund,source_file,source_page
+Property taxes,24054945,24054945,24138625,83680,83680,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Franchise taxes,1038800,1038800,1089079,50279,50279,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Interest on delinquent taxes,231626,231626,213939,-17687,-17687,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Rentals and leases,44290,44290,51186,6896,6896,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+General charges,2179692,2179692,3511932,1332240,1332240,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Grants,342547,342547,3857619,3515072,3515072,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Sales tax,7048111,7048111,6259696,-788415,-788415,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+State liquor tax,744882,744882,692452,-52430,-52430,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Refunds and reimbursements,757617,757617,524523,-233094,-233094,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Investment income,0,0,136232,136232,136232,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Donations,4766,4766,74015,69249,69249,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Principal payments received,433,433,0,-433,-433,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Interest,3098858,3098858,5395014,2296156,2296156,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
+Other miscellaneous,4122751,4122751,3881652,-241099,-241099,True,2024,Pocatello,General Fund,pocatello_acfr_2024.pdf,34
