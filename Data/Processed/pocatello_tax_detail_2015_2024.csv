@@ -1,0 +1,11 @@
+fiscal_year,property_tax,franchise_taxes,total_taxes,state_sales_tax,state_liquor_tax,state_highway_tax,county_road_bridge,total_intergovernmental,total_tax_revenues,tax_subtotal_difference,intergovernmental_subtotal_difference,reported_total_difference,municipality,reporting_scope,accounting_basis,unit,source_page
+2015,27478000,1045000,28523000,4234000,570000,1900000,600000,7304000,37079000,0,0,1252000,Pocatello,Governmental Activities,Accrual basis,USD,171
+2016,27068000,1046000,28114000,4371000,605000,2526000,1054000,8556000,36686000,0,0,16000,Pocatello,Governmental Activities,Accrual basis,USD,171
+2017,27961000,1042000,29003000,4494000,642000,2538000,898000,8572000,37811000,0,0,236000,Pocatello,Governmental Activities,Accrual basis,USD,171
+2018,29686000,993000,30649000,4722000,670000,2557000,859000,8808000,39457000,-30000,0,0,Pocatello,Governmental Activities,Accrual basis,USD,171
+2019,30736000,945000,31681000,4893000,660000,2675000,594000,8822000,40503000,0,0,0,Pocatello,Governmental Activities,Accrual basis,USD,171
+2020,32198000,939000,33137000,5030000,697000,2633000,9000,8369000,41506000,0,0,0,Pocatello,Governmental Activities,Accrual basis,USD,171
+2021,30659000,963000,31622000,4989000,782000,2786000,1606000,10163000,41785000,0,0,0,Pocatello,Governmental Activities,Accrual basis,USD,171
+2022,30933000,1029000,31962000,6160000,729000,2674000,769000,10333000,42295000,0,1000,0,Pocatello,Governmental Activities,Accrual basis,USD,171
+2023,32320000,1065000,33385000,6136000,576000,2721000,690000,10123000,43508000,0,0,0,Pocatello,Governmental Activities,Accrual basis,USD,171
+2024,32586000,1089000,33675000,6260000,692000,2786000,693000,10431000,44106000,0,0,0,Pocatello,Governmental Activities,Accrual basis,USD,171
